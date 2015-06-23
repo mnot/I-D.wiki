@@ -6,3 +6,4 @@ _Please link to known implementations below. Applications that use the http prob
 * Ruby on Rails: [api_problem](https://github.com/guillec/api_problem)
 * PHP: [ApiProblem](https://github.com/zircote/ApiProblem)
 * Spring: [spring-rest-exception-handler](https://github.com/jirutka/spring-rest-exception-handler)
+* DotNet: [Tavis.Problem](https://github.com/tavis-software/tavis.problem)
