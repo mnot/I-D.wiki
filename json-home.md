@@ -20,4 +20,4 @@ _Having a home page for a HTTP API has a lot of benefits, such as the ability to
 
 ## Implementations
 
-_If you use json-home documents in your application, have software that produces or consumes them, or otherwise implement the spec, please list it here, with a link. Closed source is fine too._
+_If you use API Home documents in your application, have software that produces or consumes them, or otherwise implement the spec (either in its JSON or [XML](https://tools.ietf.org/html/draft-wilde-home-xml) form), please list it here, with a link. Closed source is fine too._
