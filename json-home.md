@@ -11,7 +11,6 @@ I've received a fair amount of positive support for this effort, but not enough 
 You can get involved in the specification by:
 
 * Opening and/or adding to [issues](https://github.com/mnot/I-D/issues?q=is%3Aopen+is%3Aissue+label%3Ajson-home) about it
-* Discussing it using the annotations bar on the [HTML spec](http://mnot.github.io/I-D/json-home/)
 * Listing your implementation and/or use case below
 
 ## Use Cases and Benefits
