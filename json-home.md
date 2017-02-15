@@ -30,6 +30,7 @@ _If you use API Home documents in your application, have software that produces 
 * [json-home.js](https://github.com/RBernhardt/json-home.js) - JavaScript + jQuery
 * [apiclient](https://github.com/plinss/apiclient) - Python
 * [jsonhome](https://github.com/jamielennox/jsonhome) - Python
+* [hsdk](https://github.com/krainboltgreene/hsdk.js) - JavaScript
 
 ## Other Things
 
