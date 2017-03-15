@@ -2,10 +2,6 @@
 
 _This is a tracking page for the [Home Documents for HTTP APIs specification](http://mnot.github.io/I-D/json-home/)._
 
-## Status
-
-I've received a fair amount of positive support for this effort, but not enough to indicate that it's either done, or worth pushing to a full standard. So, if you want to see a json-home RFC, please get involved!
-
 ## Get Involved
 
 You can get involved in the specification by:
